@@ -103,7 +103,7 @@ query = "What is the temperature in Tokyo today?"
 
 personal_agent = JarvisAgent(
     client = client,
-    model = "openai/gpt-oss-120b",
+    model = "llama-3.3-70b-versatile",
     system = "You are a helpful assistant named Alex",
     tools = [weather_tool_schema]
 )
